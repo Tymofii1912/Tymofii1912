@@ -12,4 +12,4 @@ I’m an early-career DevOps engineer in Florida, focused on CI/CD and cloud inf
 
 `Linux` · `Docker` · `Kubernetes / K3s` · `GitHub Actions` · `Azure DevOps` · `Bicep` · `Prometheus` · `Grafana`
 
-[LinkedIn](https://www.linkedin.com/in/tymofii-chernoivanov-89992939b/)
+[LinkedIn](https://www.linkedin.com/in/tymofii-chern/)
